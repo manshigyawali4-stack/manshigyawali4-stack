@@ -1,16 +1,19 @@
 ## Hi there 👋
+Welcome to my GitHub profile!
+This is a new account where I’ll be sharing my learning journey and projects.
 
-<!--
-**manshigyawali4-stack/manshigyawali4-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Skills & Technologies
+HTML
+CSS
+JavaScript
+PHP
+🚀 About Me
 
-Here are some ideas to get you started:
+I’m currently building my skills in web development and will be adding projects here soon.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 Future Plans
+Upload web development projects
+Improve frontend and backend skills
+Explore new technologies
+
+
